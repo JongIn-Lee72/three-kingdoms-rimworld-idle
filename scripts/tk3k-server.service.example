@@ -1,0 +1,22 @@
+# Example systemd unit for 24/7 authoritative headless server hosting.
+# Replace <USER> and <REPO_PATH>, then:
+#   sudo cp scripts/tk3k-server.service.example /etc/systemd/system/tk3k-server.service
+#   sudo systemctl daemon-reload && sudo systemctl enable --now tk3k-server
+
+[Unit]
+Description=Three Kingdoms x RimWorld Headless Authoritative Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=<USER>
+WorkingDirectory=<REPO_PATH>
+ExecStart=/home/<USER>/.local/bin/godot --headless --path <REPO_PATH> scenes/headless_server.tscn -- --port=9090
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
