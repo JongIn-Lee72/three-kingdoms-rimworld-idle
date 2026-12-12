@@ -1,0 +1,16 @@
+{
+  "godot-gdscript-check": {
+    "PostToolUse": [
+      {
+        "matcher": "write_to_file|replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/post_gd_check.py",
+            "timeout": 25
+          }
+        ]
+      }
+    ]
+  }
+}

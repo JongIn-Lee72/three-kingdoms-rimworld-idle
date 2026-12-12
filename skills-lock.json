@@ -1,0 +1,47 @@
+{
+  "skills": {
+    "godot-4-api-pitfalls": {
+      "commit": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "computedHash": "b0ab0d6f89f423b40fdfa929aa3f8b94f30df1babb8f7e07e1caa68036ab6c5f",
+      "skillPath": "skills/godot-4-api-pitfalls/SKILL.md",
+      "source": "ziva-sh/godot-skills",
+      "sourceType": "github"
+    },
+    "godot-control-layout": {
+      "commit": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "computedHash": "963e6b7ad11401828dc08f8fe0499d533057af0e035d6b7b2e8b69de3b63c661",
+      "skillPath": "skills/godot-control-layout/SKILL.md",
+      "source": "ziva-sh/godot-skills",
+      "sourceType": "github"
+    },
+    "godot-scene-organization": {
+      "commit": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "computedHash": "e5090a963bd2dafb626e6beb77b6c16a9bb896cd3324892f258dccac7eb95b61",
+      "skillPath": "skills/godot-scene-organization/SKILL.md",
+      "source": "ziva-sh/godot-skills",
+      "sourceType": "github"
+    },
+    "godot-signals": {
+      "commit": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "computedHash": "720e657831b50d62012d4ab77f32e5500e8d58aeed4275d6dab6a0b5ba49caf3",
+      "skillPath": "skills/godot-signals/SKILL.md",
+      "source": "ziva-sh/godot-skills",
+      "sourceType": "github"
+    },
+    "godot-tilemaplayer": {
+      "commit": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "computedHash": "17781c674dd00cbd0de718c1c5dc8905b3fff4fe6eae0cbfe355e4c81c6f72cb",
+      "skillPath": "skills/godot-tilemaplayer/SKILL.md",
+      "source": "ziva-sh/godot-skills",
+      "sourceType": "github"
+    },
+    "godot-verify": {
+      "commit": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "computedHash": "a2797104b0466113ad0cd03f1dbb9d7b6aa82b27fea471b5352bc44a1ca631ee",
+      "skillPath": "skills/godot-verify/SKILL.md",
+      "source": "ziva-sh/godot-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

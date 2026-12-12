@@ -1,0 +1,9 @@
+# Tuned for Three Kingdoms x RimWorld Godot 4.4.1 codebase
+# Allows _prefixed local vars (used to satisfy return_value_discarded=1)
+disable:
+  - class-definitions-order
+  - max-file-lines
+  - max-public-methods
+  - max-returns
+  - max-line-length
+function-variable-name: _?[a-z][a-z0-9_]*
