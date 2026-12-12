@@ -1,0 +1,57 @@
+WAFU Free Sampler Vol.2 - Japanese Game Music (12 tracks from 12 packs)
+License Agreement (Royalty-Free)
+
+Copyright (c) 2026 WAFU Sound Works. All rights reserved.
+
+This sampler is free. By downloading it, you are granted the same
+non-exclusive, worldwide, royalty-free license as buyers of the full
+WAFU packs:
+
+YOU MAY:
+- Use the music in unlimited commercial and non-commercial projects:
+  video games, apps, videos, streams, films, podcasts, tabletop
+  projects, and similar media.
+- Play the music inside your game world - from a radio, boombox,
+  record player, jukebox, TV or shop speaker that players can carry,
+  switch on and off or hear in 3D - and let it be heard in players'
+  videos and streams of your game. (Distributing the audio files on
+  their own is still not allowed; see below.)
+- Modify, edit, remix, loop, layer, or adapt the tracks to fit your
+  project. Crossfading between tracks, pausing and resuming them,
+  lowering the music under dialogue, voice chat or sound effects,
+  filtering it, or re-cutting it shorter, is fine and encouraged.
+- Use the music in monetized content (YouTube, Twitch, etc.).
+- Keep using the music forever. No recurring fees, no royalties.
+
+CONTENT ID:
+- No Content ID claims: WAFU Sound Works does not register these tracks with YouTube Content ID or any other fingerprinting service, so your videos and streams will not receive claims from us.
+
+YOU MAY NOT:
+- Resell, redistribute, or sublicense the audio files themselves,
+  whether original or modified, as standalone audio (e.g. in another
+  asset pack, sample library, sound effect library, or template).
+  You may link to the itch.io page so others can download the sampler
+  themselves.
+- Upload the tracks to music streaming or distribution platforms
+  (Spotify, Apple Music, YouTube Content ID, etc.) as your own work.
+- Claim authorship of the original compositions.
+- Use the audio files to train, fine-tune, or seed generative AI models.
+
+CREDIT:
+- Not required. If you would like to credit, "Music: WAFU Sound Works"
+  is appreciated.
+
+DISCLOSURE:
+- These tracks were generated with the assistance of generative AI
+  (Suno, paid commercial plan). Selection, key and tempo measurement,
+  loop editing and loudness matching were done by hand in Japan.
+  Each track also appears in a full WAFU pack (the source volume is
+  in the file name and in README.txt).
+  See the store page for details.
+
+LIABILITY:
+- This sampler is provided "as is" without warranty of any kind. In no
+  event shall the author be liable for any claim or damages arising
+  from the use of this sampler.
+
+Contact: syarumariann222638@gmail.com

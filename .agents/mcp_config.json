@@ -6,6 +6,12 @@
       "env": {
         "GODOT_PATH": "${HOME}/.local/bin/godot"
       }
+    },
+    "uibowl": {
+      "url": "https://uibowl.io/api/mcp"
+    },
+    "figma": {
+      "url": "https://mcp.figma.com/mcp"
     }
   }
 }

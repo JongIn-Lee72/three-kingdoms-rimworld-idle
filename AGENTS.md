@@ -16,7 +16,7 @@
    - **No Wall-Clock Time in Simulation**: NEVER call `Time.get_ticks_msec()` or `Time.get_unix_time_from_system()` inside `src/micro/`, `src/macro/`, or `src/faction/`. Advance simulation strictly via `SimClock.tick_id`.
 2. **Layer 2 — Declarative UTF-8 Data (`data/`, `assets/`)**:
    - Use pure UTF-8 JSON (`data/*.json`) and SQLite DDL (`data/schemas/world_state_schema.sql`).
-   - Do NOT commit binary `.tres` resources or editor-only binary blobs. Keep `assets/` 100% CC0 / SIL OFL compliant and registered in `data/assets_manifest.json`.
+   - Do NOT commit binary `.tres` resources or editor-only binary blobs. Keep `assets/` 100% commercially usable (`CC0-1.0`, `CC-BY-4.0`, `CC-BY-3.0`, `MIT`, `SIL-OFL-1.1`, or explicit `FREE-COMMERCIAL` with attribution) and registered in `data/assets_manifest.json` and `assets/ASSETS_ATTRIBUTION.md`.
 3. **Layer 3 — Minimal Scenes & Programmatic UI (`scenes/`, `src/ui/`)**:
    - Keep `scenes/main_client.tscn` and `scenes/headless_server.tscn` minimal (<30 lines). Build UI programmatically in `src/ui/*.gd`.
    - UI scripts MUST NEVER mutate simulation state directly — dispatch declarative `Intent` commands and render read-only snapshots.

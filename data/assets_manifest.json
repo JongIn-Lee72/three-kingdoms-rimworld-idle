@@ -23,7 +23,10 @@
     "SEAL_VERIFY": "res://assets/audio/sfx/drop_002.ogg"
   },
   "bgm_tracks": {
-    "MAIN_THREE_KINGDOMS": "res://assets/audio/bgm/east_asian_theme.ogg"
+    "MAIN_THREE_KINGDOMS": "res://assets/audio/bgm/east_asian_theme.ogg",
+    "MANOR_DAY": "res://assets/audio/bgm/wafu_castle_town_loop.ogg",
+    "MACRO_SIEGE": "res://assets/audio/bgm/wafu_yagura_siege_loop.ogg",
+    "INTERVIEW_CHRONICLE": "res://assets/audio/bgm/wafu_writing_desk_loop.ogg"
   },
   "assets": [
     {
@@ -355,6 +358,771 @@
       "license": "CC0-1.0",
       "bytes": 136,
       "sha256": "ec6b95abaafd791f47f8dccf64132773044d43a194fea3de809a62011e593074"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/tilesets/wafu_town_16x16.png",
+      "category": "tileset",
+      "license": "CC0-1.0",
+      "source_pack": "keimori-lab — Wafu Town 16x16 Tileset (itch.io)",
+      "source_url": "https://keimori-lab.itch.io/wafu-town-16x16-tileset",
+      "bytes": 3669,
+      "sha256": "28cd53e4ab6ca9b0018b6a1fe8c81b4a0b6218115ee9ec43c56383da7ce74709"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/tilesets/jianghu_terrain_atlas.png",
+      "category": "tileset",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 8052,
+      "sha256": "6835eaea6f99ba0abb15e77fd513b635e671a6a3bb6704b4a1dacb5f2e569f9c"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/tilesets/jianghu_town_canal.png",
+      "category": "tileset",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 1690,
+      "sha256": "9efd7932dc6f97f7e7e98432be49e1f4cb9fed7cb0d3d45874694f58b69589ae"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/tilesets/jianghu_town_slab_grass.png",
+      "category": "tileset",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 3815,
+      "sha256": "005365038fb834d63395b92492632ce0b0c29fabcc9112c6050cc9a59a3b765b"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/market_stall.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 1337,
+      "sha256": "bdd2ffea1ae2054003f6e03d9b8d8e5de888e4911c84f0a6428ac37d3c66e410"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/pole_lantern.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 789,
+      "sha256": "ff1aa62ffc44444e6dfe60f672efbf8447edbdd915c60ed964f2617a7d888cc3"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/stone_lantern.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 1066,
+      "sha256": "4edb94d5175a25666dec632352d6dfd51cca76f6edd04357ba4d1060ba74268a"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/rice_sacks.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 819,
+      "sha256": "e30a86c545f74b67030f130a103d1081d84334a9ad6ffc98cf3009cd06233666"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/well.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 1885,
+      "sha256": "5a69d17f1a454eccaa880a43c55da73b382da17a5de1b8a3f782ce824047c61b"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/barrel.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 477,
+      "sha256": "ddee0872540f3d4275775389b09e131c354acb221590926694ce20f273868503"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/baskets.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 1031,
+      "sha256": "3f230fb577020ab8468a3541aedc90cc29fa48e37ff04da8e93f63d8ffd87f55"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/bench.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 346,
+      "sha256": "dc1a3096c76b64c4d2f4c9a76d55692b821093a4d0d8e9a35907a26ac1b0a010"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/chest_closed.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 381,
+      "sha256": "4d8568d7583d9035e28f831f81f5e1a53979d69e21b17fd09594362b03cafd33"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/jar_large.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 403,
+      "sha256": "78d817de67ceeaa11246168beb3d27e502b388db5991dc54df00cf5df7273610"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/jar_small.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 335,
+      "sha256": "2963da11decc6168372149edae140432ebb6ae882e67cf372ae4fc5c578e9917"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/props/water_jar.png",
+      "category": "prop",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 673,
+      "sha256": "7af48c4e7c3450fc1bf7768c2097f4c0fbc4c5d4ae75fe5d775f8540e4d95751"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/swordsman_idle_sheet.png",
+      "category": "sprite",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 19462,
+      "sha256": "2eb6af053a9d9a2e67b3f60c0a173a9f05753b4fa9477e53d49672d673919adb"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/swordsman_walk_sheet.png",
+      "category": "sprite",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 26134,
+      "sha256": "26b9b1aede8851adba8da964b64421a752487ec46d3daa0395eeef43726f746f"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/swordsman_attack_sheet.png",
+      "category": "sprite",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 43057,
+      "sha256": "b98f3da035151cb47cb13be89dd0348d919f807b7590e8f717fad689fad08d5b"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/bandit_idle_sheet.png",
+      "category": "sprite",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 15507,
+      "sha256": "3b79b486df507d224f4eddc89f409eb9674974e9cf16b68ca2d94300852050fa"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/bandit_walk_sheet.png",
+      "category": "sprite",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 22814,
+      "sha256": "309df876a3ffdd096c8973ddf2f065da6411c06b125aebbf638071b59b19e009"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/bandit_attack_sheet.png",
+      "category": "sprite",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 30336,
+      "sha256": "601c6cb84e04445d7edd891192ffd0540bd8e5c1d40998b50a14cc406078533d"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_gourd_wine.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 537,
+      "sha256": "c117a2a844fee9e2400faa3dcbfc81365fe0f29e4b839b4f02402f72704d987c"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_copper_coin.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 354,
+      "sha256": "c186053f4323f2bf0f4d2217be49af49b0e0f871f725f13fd9d8ab32b8100af5"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_manual_blue.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 431,
+      "sha256": "33a69807977d17d55cd64264f492b224777b1e003135bb16bfbc615af380eb4f"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_dao_broad.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 462,
+      "sha256": "a055cb62a715b7600d84e2501ff696979434bf2394afe87f395a96c3bb63475c"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_jian_plain.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 560,
+      "sha256": "32f31b2fce529540389566001781a16de0ec1b3d7ee0c841c1e3e3480f55a7c7"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_steamed_bun.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 606,
+      "sha256": "d3ba8796160c68f9b93b4ad76ff2d28121d3619ba11459152945cf6c6fcd17c7"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_robe_white.png",
+      "category": "icon",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "InFreak — Jianghu Lite Wuxia Top-Down 32x32 (itch.io)",
+      "source_url": "https://infreak.itch.io/jianghu-lite",
+      "bytes": 645,
+      "sha256": "236e40f7dac16e9ed6bd7508dcb7c30e33c8bb0bd33f58b8545a4832210f3a16"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/panel_ink.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 5595,
+      "sha256": "5298091303686f592dea37ce8447f492f67553ecbaf7de0e326cfd938bffe063"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/panel_rosewood.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 4823,
+      "sha256": "1a81ca6588590b4a618907216272e4e66cc31518f7454e721300fee65b1b7163"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/panel_jade.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 5672,
+      "sha256": "7b2e61abfef985ddf4f9422e31fdc6a19095d1e0dfc282c312024fa1f15bd7c0"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/panel_silk.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 5022,
+      "sha256": "67264c086d2d0dfbba9f9b784d7a4742aba658b79b4c0e4fa4babe811f364bc9"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/btn_jade_normal.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 2442,
+      "sha256": "c883c1bf9a5ce6ea13b7fc9c065387555242905c28846d300dfcaadb1a86a379"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/btn_jade_hover.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 1963,
+      "sha256": "a69664c52db84d9560ddd635eee83666c3d699a3bca259abc973939be919dfa0"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/btn_jade_pressed.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 2068,
+      "sha256": "28e71b12b9e4acd03fb9e835e33288037fe6c95afb219c0bb8073e6c8b3df36d"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/btn_silk_normal.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 2093,
+      "sha256": "0dadcb3883168553ba60367ae523db9a626e1e664bf2d11e7875279154f90615"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/btn_silk_hover.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 2112,
+      "sha256": "2c654835b4c94826f71ae1db3870d47d2ce156f782957b21813bcf39fb23b78f"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/btn_silk_pressed.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 3027,
+      "sha256": "a40febded83978048215f59608fb0ff9b49dc4b1284db1040564fcd606e65dda"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/divider_cloud.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 4182,
+      "sha256": "0a8aea6e88a8e1f7c2fdd6ba52364b01f1d213db9957726425b1c05698ada124"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/divider_jade.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 1289,
+      "sha256": "656ad2b621b421cd9ebeb6b820117b9b6aa9a34eea60de4a143e928c2743ecd5"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/bar_frame.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 4732,
+      "sha256": "c614c05328c8bea6cecd50b54f8933501adf815a206fd61c0d0d4ed5119a6185"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/bar_hp.png",
+      "category": "ui_border",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 2858,
+      "sha256": "6815c0f5cde72c684d17bc64f1bd402bbeff8bf578f73adfe08463efc43a86ee"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_coin_string.png",
+      "category": "icon",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 880,
+      "sha256": "edc61f6bc8fe1150b6a06daeaac6c6a6ddcb0b85dc6a8a41dcf09228fa7b6cf6"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_jade_slip.png",
+      "category": "icon",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 1052,
+      "sha256": "51a916e113bd65822788c54823dd362403c6d95f042ea25d093bb6dd12c431d5"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_token.png",
+      "category": "icon",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 593,
+      "sha256": "82da0b89fd0fae890f7c2d7838814f81e807b00f372246638723a4596b734029"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_lantern.png",
+      "category": "icon",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 832,
+      "sha256": "4a3a0bb46fff73118c9787fa4485fc430c2913c9aeffea88672c01bcaea19c2c"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_furnace.png",
+      "category": "icon",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 1132,
+      "sha256": "3e7a9923e2d4ee83520f7d2819fb6fdd8f1edc7316fe26e157d856a9ae9f3bad"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/ui/icon_talisman.png",
+      "category": "icon",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 432,
+      "sha256": "00aa9d39d2499cb0a6282de41bd62b2b6ee8b0b529037838c60d414839b322da"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/duel_swordsman_idle.png",
+      "category": "sprite",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 3296,
+      "sha256": "66638c7b88a80dbbd97635b61464b363ba1f6ba2a0b26461851a715511cff59d"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/duel_spearman_idle.png",
+      "category": "sprite",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 3654,
+      "sha256": "fe2270777bccfa3a3aaa0829b9a64d67dce3fa05b1ae825cafb19c1ef8c596c6"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/duel_archer_idle.png",
+      "category": "sprite",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 4010,
+      "sha256": "a3140ae70888732469d30b2789b986d87e895869bfc099f32ed8444569eea0f8"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/duel_scholar_idle.png",
+      "category": "sprite",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 3751,
+      "sha256": "6c85e202ccc391a279a9caeead91b49fee27999bed22959238504f1a0cea9f1b"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/duel_saber_idle.png",
+      "category": "sprite",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 4276,
+      "sha256": "a8b8e165f2a4f86953e9f27ffcd8dd6d568a1225c5131cc620f26e608356353d"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/sprites/duel_heroine_idle.png",
+      "category": "sprite",
+      "license": "CC0-1.0",
+      "source_pack": "willYEE — Xianxia Pixel Pack 2.1 (itch.io)",
+      "source_url": "https://willyee.itch.io/xianxia-pixel-pack",
+      "bytes": 3427,
+      "sha256": "dda2790635cc93d456f95de8ac3e8da13967ed13f84a9ac0dfdb9167f3cc566f"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_title_fortress_gate.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 152527,
+      "sha256": "09c275b90059c8ae3c8aa6e5b0f205188313b6e2f277747aa524128d0d19f6f0"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q1_inn_courtyard.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 168975,
+      "sha256": "c1447d30c114d4dbc906100ab0cc562895893b98c882936479f728396e35a60a"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q2_bandit_stronghold.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 186409,
+      "sha256": "55b3a25de61babb8da1e9de86228e208abe8c50c90789fec645c28f3551a72c7"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q3_county_yamen.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 205424,
+      "sha256": "38349114e8558db58bfdfa0e83cc7736e71c87793f129bae49c262970ded19bd"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q4_ancient_battlefield.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 114660,
+      "sha256": "00c9f83cdda23c6ae027bdbb77e410762c5a2da35fdcea71b85e3dbfab4c2046"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q5_martial_plaza.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 202416,
+      "sha256": "b0c023ae3eeefb7450d4c7430e1ddc46bb613f50e6977f36d5a4c0570f6e2e85"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q6_dusk_canal_bridge.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 218920,
+      "sha256": "da19ca0ac2594503d1ea51fc8af3fceb4dc14a82c4e6ac9e5dfb23073dfaebdc"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q7_riverside_tea_pavilion.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 212843,
+      "sha256": "3373b3d75930c5ec0554944e127c3ad74a542ceafecfba6fb4f8738985fb117e"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_q8_imperial_parade.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 123560,
+      "sha256": "6a6271b5498a19691ac40aeeb915893193058f876449d5e48abc458512e66ed1"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_court_throne_hall.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 182345,
+      "sha256": "576b9150ac2b3b81313e4f35029d1e3fcb2b4c622a2fe2ff13dc6657b63d5d0e"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_battle_siege_night.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 127935,
+      "sha256": "1dbe5425c5e79c8e7ead272954d8c0f0e151e8b11c0c9dfc3b924ef35249e336"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_battle_duel_cliff.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 125989,
+      "sha256": "f1cb5c1b5e6e6cc96f0b6d727a401a648f0eedfb2c4291eb3b847862cca3f872"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_battle_river_fleet.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 211748,
+      "sha256": "1c46d9deaadf22aa816eaff7b75a8262cc67623f070738159ef214c8f3ae8482"
+    },
+    {
+      "path": "res://assets/graphics/east_asian/scenes/scene_oath_peach_grove.png",
+      "category": "background",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "hoantdz — 100 Wuxia & Xianxia Pixel Battlebacks (itch.io)",
+      "source_url": "https://hoantdz.itch.io/free-100-wuxia-xianxia-pixel-art-battlebacks",
+      "bytes": 229123,
+      "sha256": "01482c0f5f16fd854136717c21ac1713258925c3de37c540eb294853fe4cd156"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_war_drum.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 649608,
+      "sha256": "9f3e2ff9a99f74586290aa56b1d6d8a50c48c18bb747cd9c91690c0473dc6b38"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_gong.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 246832,
+      "sha256": "a808ffefb5bdfecd434069bd4b4ca3abab60f5348955a9a44bbc105c982dffca"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_guqin.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 171790,
+      "sha256": "b983cf9085acfc6fb635842d47f24aaada66a21684c0f6ea26cd897c6f891dbe"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_pipa.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 173016,
+      "sha256": "b91baa128b27c58813130ca83957e989f534d3e1474fbe7350513df9c8a20025"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_erhu.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 288714,
+      "sha256": "6c787bdfc3a2b72c19e93d3f96e140e601dfd130fa90b8759a4a037e5b847f95"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_temple_bell.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 207792,
+      "sha256": "911f29f1bfcc49e4cdb5857c89693102934c51678e40107f0d728cc1d0ad6968"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_wind_chime.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 180828,
+      "sha256": "93b1d11feb94b1dbe637534b89d5e8a2d6b7e84a3b8fffa5f2de8ff696089709"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_breakthrough.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 269898,
+      "sha256": "0ef5c664f9cfb18af8817d850e4c647bdd845c05ad48232d608fdf3171cb877f"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_talisman_burn.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 204542,
+      "sha256": "52cace289a749514d098d19e5f717b5a442944d4d0c5b43f361136c556289c28"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_level_up.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 181932,
+      "sha256": "32ffc8d2db1578298edd9abcf848e6178ae6ba8683bdc1e3009ab8796234973d"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_ui_click.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 4448,
+      "sha256": "5be1c978daf9d8ed74b4a9f46371a0652228757f50c939f212bc5679f41e032f"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_ui_confirm.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 116452,
+      "sha256": "1b7648777bc3508d34bd57001220eb0593cea313cb6f83d1e5d72b21ed36957e"
+    },
+    {
+      "path": "res://assets/audio/sfx/ea_ui_error.wav",
+      "category": "sfx",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "2365836149-sketch — Xianxia & Wuxia Game Sound Pack (itch.io)",
+      "source_url": "https://2365836149-sketch.itch.io/xianxia-wuxia-sound-pack",
+      "bytes": 29160,
+      "sha256": "431041bd931cad1e9a072eea9ca4c72bbcd67d195b202abd8df5d590d3d9daa1"
+    },
+    {
+      "path": "res://assets/audio/bgm/wafu_castle_town_loop.ogg",
+      "category": "bgm",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "WAFU Sound Works — WAFU Free Sampler Vol. 2 (itch.io)",
+      "source_url": "https://wafusoundworks.itch.io/wafu-free-sampler-vol2-japanese-game-music",
+      "bytes": 5380720,
+      "sha256": "ec8824341216f12117cf1fd630f63fe63482c03bf1a66f6f10827283389e9913"
+    },
+    {
+      "path": "res://assets/audio/bgm/wafu_yagura_siege_loop.ogg",
+      "category": "bgm",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "WAFU Sound Works — WAFU Free Sampler Vol. 2 (itch.io)",
+      "source_url": "https://wafusoundworks.itch.io/wafu-free-sampler-vol2-japanese-game-music",
+      "bytes": 3480732,
+      "sha256": "68b9a147f3e6bb253186d5cda1e828b9b85dc2ff85aaedb525241b083164808a"
+    },
+    {
+      "path": "res://assets/audio/bgm/wafu_writing_desk_loop.ogg",
+      "category": "bgm",
+      "license": "FREE-COMMERCIAL",
+      "source_pack": "WAFU Sound Works — WAFU Free Sampler Vol. 2 (itch.io)",
+      "source_url": "https://wafusoundworks.itch.io/wafu-free-sampler-vol2-japanese-game-music",
+      "bytes": 4588177,
+      "sha256": "6b3187c3d90b4243a69d0fc1732f28340f9f2b0acb3db0af66f7846e653ce145"
     }
   ]
 }

@@ -289,7 +289,14 @@ func _validate_assets_manifest(path: String, errors: Array[String]) -> void:
 	if str(manifest.get("schema_version", "")) != "ASSETS_MANIFEST_V1":
 		errors.append("assets_manifest.json schema_version must be ASSETS_MANIFEST_V1")
 
-	var allowed_licenses: Array[String] = ["CC0-1.0"]
+	var allowed_licenses: Array[String] = [
+		"CC0-1.0",
+		"CC-BY-4.0",
+		"CC-BY-3.0",
+		"MIT",
+		"SIL-OFL-1.1",
+		"FREE-COMMERCIAL"
+	]
 	var assets_var: Variant = manifest.get("assets", null)
 	if not (assets_var is Array):
 		errors.append("assets_manifest.json missing assets array")
